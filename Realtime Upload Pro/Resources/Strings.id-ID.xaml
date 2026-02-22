@@ -1,0 +1,138 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <!-- App Info -->
+    <system:String x:Key="AppTitle">Realtime Upload Pro</system:String>
+    <system:String x:Key="AppSubtitle">Bringing Photos to Life, Instantly.</system:String>
+    
+    <!-- Headers -->
+    <system:String x:Key="SupportAppsHeader">📷 Aplikasi Pendukung</system:String>
+    <system:String x:Key="GoogleAccountHeader">🔗 Akun Google</system:String>
+    <system:String x:Key="ActivityLogHeader">📋 Log Aktivitas</system:String>
+    
+    <!-- Activation Dialog -->
+    <system:String x:Key="WelcomeTitle">Realtime Upload Pro</system:String>
+    <system:String x:Key="AppVersion">Version 1.1</system:String>
+    <system:String x:Key="ActivationMessage">Silakan aktifkan lisensi Anda untuk melanjutkan.</system:String>
+    <system:String x:Key="LicenseKeyLabel">Masukkan Kode Serial</system:String>
+    <system:String x:Key="ActivateButton">Aktivasi Lisensi</system:String>
+    
+    <!-- Configuration -->
+    <system:String x:Key="GoogleDriveLabel">Google Drive</system:String>
+    <system:String x:Key="ConnectButton">Masuk</system:String>
+    <system:String x:Key="SignOutButton">Keluar</system:String>
+    <system:String x:Key="LocalFolderLabel">📁 Folder Lokal (Pantau)</system:String>
+    <system:String x:Key="DriveFolderLabel">☁️ Folder Drive (Unggah Ke)</system:String>
+    <system:String x:Key="BrowseButton">📂 Pilih...</system:String>
+    <system:String x:Key="FileFilterLabel">🎯 Filter Jenis File</system:String>
+    
+    <!-- Link Buttons -->
+    <system:String x:Key="CreateLinkButton">🔗 Buat Link</system:String>
+    <system:String x:Key="CopyLinkButton">📋 Salin Link</system:String>
+    <system:String x:Key="ShowQRButton">📱 Tampilkan QR</system:String>
+    <system:String x:Key="CreateLinkTitle">Buat Link</system:String>
+    <system:String x:Key="SelectDriveFolderFirst">Silakan pilih folder Drive terlebih dahulu.</system:String>
+    <system:String x:Key="LinkCopiedTitle">Link Disalin</system:String>
+    <system:String x:Key="LinkCopiedMessage">Link publik telah disalin ke clipboard.</system:String>
+    <system:String x:Key="SaveQRTitle">Simpan Kode QR</system:String>
+    <system:String x:Key="QRSavedMessage">Kode QR berhasil disimpan.</system:String>
+    
+    <!-- File Filters -->
+    <system:String x:Key="FilterJpegOnly">🖼️ Hanya JPEG</system:String>
+    <system:String x:Key="FilterRawOnly">📷 Hanya RAW</system:String>
+    <system:String x:Key="FilterBoth">📁 Keduanya (JPEG + RAW)</system:String>
+    
+    <!-- App Launchers -->
+    <system:String x:Key="AppSony">Sony Imaging Edge</system:String>
+    <system:String x:Key="AppCanon">Canon EOS Utility</system:String>
+    <system:String x:Key="AppNikon">Nikon NX Tether</system:String>
+    <system:String x:Key="AppFuji">Fujifilm Tether</system:String>
+    <system:String x:Key="AppCaptureOne">Capture One</system:String>
+    <system:String x:Key="AppLightroom">Lightroom Classic</system:String>
+    <system:String x:Key="AppNotFoundTitle">Aplikasi Tidak Ditemukan</system:String>
+    <system:String x:Key="AppNotFoundMessage">Aplikasi tidak dapat ditemukan di komputer ini.</system:String>
+    
+    <!-- Buttons -->
+    <system:String x:Key="ClearLogButton">🗑️ Hapus Log</system:String>
+    <system:String x:Key="CopyLogButton">📋 Salin Log</system:String>
+    <system:String x:Key="ResetButton">🔄 Reset</system:String>
+    <system:String x:Key="CheckUpdatesButton">🔄 Check for Updates</system:String>
+    <system:String x:Key="LanguageButton">🌐 Bahasa</system:String>
+    
+    <!-- Updates -->
+    <system:String x:Key="CheckUpdatesTitle">Periksa Pembaruan</system:String>
+    <system:String x:Key="NoUpdatesMessage">Anda menggunakan versi terbaru.</system:String>
+    
+    <!-- Status Messages -->
+    <system:String x:Key="StatusReady">Siap</system:String>
+    <system:String x:Key="StatusConnecting">Menghubungkan...</system:String>
+    <system:String x:Key="StatusConnected">Terhubung</system:String>
+    <system:String x:Key="StatusAuthFailed">Autentikasi Gagal</system:String>
+    <system:String x:Key="StatusMonitoring">Pemantauan Aktif...</system:String>
+    <system:String x:Key="StatusNotSelected">Belum Dipilih</system:String>
+    
+    <!-- Log Messages -->
+    <system:String x:Key="LogDriveAuthenticated">Google Drive berhasil terhubung.</system:String>
+    <system:String x:Key="LogDriveAuthFailed">Gagal menghubungkan Google Drive.</system:String>
+    <system:String x:Key="LogSignedOut">Keluar dari Google Drive.</system:String>
+    <system:String x:Key="LogFolderSelected">Folder Drive dipilih:</system:String>
+    <system:String x:Key="LogNoFolders">Tidak ada folder di Drive.</system:String>
+    <system:String x:Key="LogLocalFolderSet">Folder lokal diatur ke:</system:String>
+    <system:String x:Key="LogMonitoringStarted">Pemantauan dimulai:</system:String>
+    <system:String x:Key="LogMonitoringStopped">Pemantauan dihentikan.</system:String>
+    <system:String x:Key="LogFileDetected">📥 Terdeteksi:</system:String>
+    <system:String x:Key="LogUploadStarted">⬆️ Mengunggah:</system:String>
+    <system:String x:Key="LogUploadProgress">📊 Progress:</system:String>
+    <system:String x:Key="LogUploadComplete">✅ Terunggah:</system:String>
+    <system:String x:Key="LogUploadFailed">❌ Gagal unggah:</system:String>
+    <system:String x:Key="LogLinkCreated">Link publik dibuat:</system:String>
+    <system:String x:Key="LogLinkCopied">Link disalin ke clipboard.</system:String>
+    <system:String x:Key="LogLogsCopied">Log disalin ke clipboard.</system:String>
+    <system:String x:Key="LogAppNotFound">Aplikasi tidak ditemukan:</system:String>
+    <system:String x:Key="LogConfigReset">Konfigurasi direset ke default.</system:String>
+    <system:String x:Key="LogCheckingUpdates">Memeriksa pembaruan...</system:String>
+    <system:String x:Key="LogMonitoringRestarted">🔄 Pemantauan dimulai ulang:</system:String>
+    <system:String x:Key="FileSizeKB">KB</system:String>
+    <system:String x:Key="FileSizeMB">MB</system:String>
+    
+    <!-- Footer -->
+    <system:String x:Key="FooterText">Hak Cipta © 2026 | @ryanekopram | @ryanekoapps | Dibuat di Indonesia 🇮🇩</system:String>
+    
+    <!-- Folder Picker Dialog -->
+    <system:String x:Key="SelectDriveFolder">Pilih Folder Drive</system:String>
+    <system:String x:Key="CreateNewFolder">Buat Folder Baru</system:String>
+    <system:String x:Key="Loading">Memuat...</system:String>
+    <system:String x:Key="NoSubfolders">Tidak ada subfolder</system:String>
+    <system:String x:Key="ClickSelectHint">Klik 'Pilih Folder Ini' untuk memilih folder saat ini</system:String>
+    <system:String x:Key="WillSelect">Akan dipilih: </system:String>
+    <system:String x:Key="SelectThisFolder">Pilih Folder Ini</system:String>
+    <system:String x:Key="Close">Tutup</system:String>
+    <system:String x:Key="NewFolderTitle">Buat Folder Baru</system:String>
+    <system:String x:Key="FolderNamePrompt">Nama folder:</system:String>
+    <system:String x:Key="DefaultFolderName">Folder Baru</system:String>
+    <system:String x:Key="MyDrive">My Drive</system:String>
+    
+    <!-- License Messages -->
+    <system:String x:Key="LicenseLockedTitle">Lisensi Terkunci</system:String>
+    <system:String x:Key="LicenseLockedMessage">Lisensi Anda aktif di perangkat lain. Silakan hubungi support untuk memindahkan lisensi.</system:String>
+    <system:String x:Key="LicenseValidating">Memvalidasi...</system:String>
+    <system:String x:Key="LicenseEnterKey">Silakan masukkan kunci lisensi.</system:String>
+    <system:String x:Key="LicenseInvalid">Kunci lisensi tidak valid atau perangkat tidak cocok.</system:String>
+    <system:String x:Key="LicenseError">Error: </system:String>
+    <system:String x:Key="LogLicenseVerified">Lisensi berhasil diverifikasi.</system:String>
+    <system:String x:Key="LogLicenseUnlicensed">Mode Trial / Tanpa Lisensi. Silakan masukkan lisensi.</system:String>
+    <system:String x:Key="SerialEmpty">Kode serial tidak boleh kosong</system:String>
+    <system:String x:Key="LicenseActivated">Aktif!</system:String>
+    <system:String x:Key="LicenseAlreadyUsed">Lisensi sudah digunakan di perangkat lain. Hubungi Admin.</system:String>
+    <system:String x:Key="LicenseNotFound">Nomor serial tidak ditemukan</system:String>
+    <system:String x:Key="ConnectionFailed">Koneksi gagal. Periksa internet Anda.</system:String>
+    <system:String x:Key="LicenseErrorGeneric">Terjadi kesalahan. Silakan coba lagi.</system:String>
+    <system:String x:Key="VerifyingLicenseTitle">Memverifikasi Lisensi</system:String>
+    <system:String x:Key="VerifyingLicenseMessage">Sedang memverifikasi lisensi Anda...</system:String>
+    <system:String x:Key="NoInternetTitle">Tidak Ada Internet</system:String>
+    <system:String x:Key="NoInternetMessage">Tidak dapat memverifikasi lisensi. Periksa koneksi internet dan coba lagi.</system:String>
+    <system:String x:Key="RetryButton">Coba Lagi</system:String>
+    <system:String x:Key="QuitButton">Keluar</system:String>
+    
+</ResourceDictionary>

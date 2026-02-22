@@ -1,0 +1,25 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.userosscache
+
+## Build outputs
+[Dd]ebug/
+[Rr]elease/
+
+## NuGet
+packages/
+*.nupkg
+project.lock.json
+
+## OS files
+.DS_Store
+._*
+Thumbs.db
+
+## Runtime files
+windowsdesktop-runtime-*.exe

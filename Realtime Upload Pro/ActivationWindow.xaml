@@ -1,0 +1,87 @@
+<Window x:Class="Realtime_Upload_Pro.ActivationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:ui="http://schemas.modernwpf.com/2019"
+        ui:WindowHelper.UseModernWindowStyle="True"
+        mc:Ignorable="d"
+        Title="{DynamicResource AppTitle}" 
+        Height="550" Width="450"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Main Content -->
+        <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center" Width="350">
+            
+            <!-- Logo -->
+            <Border Width="100" Height="100" CornerRadius="20" Margin="0,0,0,20" HorizontalAlignment="Center">
+                <Border.Background>
+                    <ImageBrush ImageSource="Assets/logo.png" Stretch="UniformToFill"/>
+                </Border.Background>
+                <Border.Effect>
+                    <DropShadowEffect Color="#000000" BlurRadius="15" ShadowDepth="3" Opacity="0.2"/>
+                </Border.Effect>
+            </Border>
+            
+            <!-- App Name -->
+            <TextBlock Text="{DynamicResource WelcomeTitle}" 
+                       FontSize="28" FontWeight="Bold" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,0,0,5"/>
+            
+            <!-- Version -->
+            <TextBlock Text="{DynamicResource AppVersion}" 
+                       FontSize="14" Foreground="Gray" 
+                       HorizontalAlignment="Center" 
+                       Margin="0,0,0,30"/>
+            
+            <!-- Divider -->
+            <Separator Margin="0,0,0,30"/>
+            
+            <!-- Serial Number Label -->
+            <TextBlock Text="{DynamicResource LicenseKeyLabel}" 
+                       FontSize="14" FontWeight="SemiBold" 
+                       Margin="0,0,0,8"/>
+            
+            <!-- Serial Number Input -->
+            <TextBox x:Name="TxtLicenseKey"
+                     FontSize="16" 
+                     ui:ControlHelper.PlaceholderText="XXXXXXXX-XXXXXXXX"/>
+            
+            <!-- Activate Button -->
+            <Button x:Name="BtnActivate" 
+                    Content="{DynamicResource ActivateButton}" 
+                    HorizontalAlignment="Stretch" 
+                    Height="45"
+                    FontSize="16"
+                    Margin="0,20,0,0"
+                    Click="BtnActivate_Click"
+                    Style="{StaticResource AccentButtonStyle}"/>
+            
+            <!-- Status Message -->
+            <TextBlock x:Name="TxtStatus" 
+                       Text="" 
+                       Margin="0,15,0,0" 
+                       HorizontalAlignment="Center"
+                       TextWrapping="Wrap"
+                       TextAlignment="Center"
+                       Foreground="Red"/>
+        </StackPanel>
+        
+        <!-- Footer -->
+        <TextBlock Grid.Row="1" HorizontalAlignment="Center" Margin="0,0,0,20" Foreground="Gray" FontSize="11" FontFamily="Segoe UI Emoji">
+            <Run Text="Copyright © 2026 | "/>
+            <Hyperlink NavigateUri="https://instagram.com/ryanekopram" RequestNavigate="Hyperlink_RequestNavigate" Foreground="#0078D7">@ryanekopram</Hyperlink>
+            <Run Text=" &amp; "/>
+            <Hyperlink NavigateUri="https://instagram.com/ryanekoapps" RequestNavigate="Hyperlink_RequestNavigate" Foreground="#0078D7">@ryanekoapps</Hyperlink>
+            <Run Text=" | Made in Indonesia 🇮🇩"/>
+        </TextBlock>
+    </Grid>
+</Window>

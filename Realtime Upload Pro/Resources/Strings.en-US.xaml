@@ -1,0 +1,138 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <!-- App Info -->
+    <system:String x:Key="AppTitle">Realtime Upload Pro</system:String>
+    <system:String x:Key="AppSubtitle">Bringing Photos to Life, Instantly.</system:String>
+    
+    <!-- Headers -->
+    <system:String x:Key="SupportAppsHeader">📷 Support Apps</system:String>
+    <system:String x:Key="GoogleAccountHeader">🔗 Google Account</system:String>
+    <system:String x:Key="ActivityLogHeader">📋 Activity Log</system:String>
+    
+    <!-- Activation Dialog -->
+    <system:String x:Key="WelcomeTitle">Realtime Upload Pro</system:String>
+    <system:String x:Key="AppVersion">Version 1.1</system:String>
+    <system:String x:Key="ActivationMessage">Please activate your license to continue.</system:String>
+    <system:String x:Key="LicenseKeyLabel">Enter Serial Code</system:String>
+    <system:String x:Key="ActivateButton">Activate License</system:String>
+    
+    <!-- Configuration -->
+    <system:String x:Key="GoogleDriveLabel">Google Drive</system:String>
+    <system:String x:Key="ConnectButton">Sign In</system:String>
+    <system:String x:Key="SignOutButton">Sign Out</system:String>
+    <system:String x:Key="LocalFolderLabel">📁 Local Folder (Watch)</system:String>
+    <system:String x:Key="DriveFolderLabel">☁️ Drive Folder (Upload To)</system:String>
+    <system:String x:Key="BrowseButton">📂 Browse...</system:String>
+    <system:String x:Key="FileFilterLabel">🎯 File Type Filter</system:String>
+    
+    <!-- Link Buttons -->
+    <system:String x:Key="CreateLinkButton">🔗 Create Link</system:String>
+    <system:String x:Key="CopyLinkButton">📋 Copy Link</system:String>
+    <system:String x:Key="ShowQRButton">📱 Show QR</system:String>
+    <system:String x:Key="CreateLinkTitle">Create Link</system:String>
+    <system:String x:Key="SelectDriveFolderFirst">Please select a Drive folder first.</system:String>
+    <system:String x:Key="LinkCopiedTitle">Link Copied</system:String>
+    <system:String x:Key="LinkCopiedMessage">The public link has been copied to clipboard.</system:String>
+    <system:String x:Key="SaveQRTitle">Save QR Code</system:String>
+    <system:String x:Key="QRSavedMessage">QR Code saved successfully.</system:String>
+    
+    <!-- File Filters -->
+    <system:String x:Key="FilterJpegOnly">🖼️ JPEG Only</system:String>
+    <system:String x:Key="FilterRawOnly">📷 RAW Only</system:String>
+    <system:String x:Key="FilterBoth">📁 Both (JPEG + RAW)</system:String>
+    
+    <!-- App Launchers -->
+    <system:String x:Key="AppSony">Sony Imaging Edge</system:String>
+    <system:String x:Key="AppCanon">Canon EOS Utility</system:String>
+    <system:String x:Key="AppNikon">Nikon NX Tether</system:String>
+    <system:String x:Key="AppFuji">Fujifilm Tether</system:String>
+    <system:String x:Key="AppCaptureOne">Capture One</system:String>
+    <system:String x:Key="AppLightroom">Lightroom Classic</system:String>
+    <system:String x:Key="AppNotFoundTitle">Application Not Found</system:String>
+    <system:String x:Key="AppNotFoundMessage">The application could not be found on this computer.</system:String>
+    
+    <!-- Buttons -->
+    <system:String x:Key="ClearLogButton">🗑️ Clear Log</system:String>
+    <system:String x:Key="CopyLogButton">📋 Copy Log</system:String>
+    <system:String x:Key="ResetButton">🔄 Reset</system:String>
+    <system:String x:Key="CheckUpdatesButton">🔄 Check for Updates</system:String>
+    <system:String x:Key="LanguageButton">🌐 Language</system:String>
+    
+    <!-- Updates -->
+    <system:String x:Key="CheckUpdatesTitle">Check for Updates</system:String>
+    <system:String x:Key="NoUpdatesMessage">You are using the latest version.</system:String>
+    
+    <!-- Status Messages -->
+    <system:String x:Key="StatusReady">Ready</system:String>
+    <system:String x:Key="StatusConnecting">Connecting...</system:String>
+    <system:String x:Key="StatusConnected">Connected</system:String>
+    <system:String x:Key="StatusAuthFailed">Authentication Failed</system:String>
+    <system:String x:Key="StatusMonitoring">Monitoring Active...</system:String>
+    <system:String x:Key="StatusNotSelected">Not Selected</system:String>
+    
+    <!-- Log Messages -->
+    <system:String x:Key="LogDriveAuthenticated">Google Drive authenticated.</system:String>
+    <system:String x:Key="LogDriveAuthFailed">Failed to authenticate Google Drive.</system:String>
+    <system:String x:Key="LogSignedOut">Signed out from Google Drive.</system:String>
+    <system:String x:Key="LogFolderSelected">Drive folder selected:</system:String>
+    <system:String x:Key="LogNoFolders">No folders found in Drive.</system:String>
+    <system:String x:Key="LogLocalFolderSet">Local folder set to:</system:String>
+    <system:String x:Key="LogMonitoringStarted">Monitoring started:</system:String>
+    <system:String x:Key="LogMonitoringStopped">Monitoring stopped.</system:String>
+    <system:String x:Key="LogFileDetected">📥 Detected:</system:String>
+    <system:String x:Key="LogUploadStarted">⬆️ Uploading:</system:String>
+    <system:String x:Key="LogUploadProgress">📊 Progress:</system:String>
+    <system:String x:Key="LogUploadComplete">✅ Uploaded:</system:String>
+    <system:String x:Key="LogUploadFailed">❌ Upload failed:</system:String>
+    <system:String x:Key="LogLinkCreated">Public link created:</system:String>
+    <system:String x:Key="LogLinkCopied">Link copied to clipboard.</system:String>
+    <system:String x:Key="LogLogsCopied">Logs copied to clipboard.</system:String>
+    <system:String x:Key="LogAppNotFound">App not found:</system:String>
+    <system:String x:Key="LogConfigReset">Configuration reset to defaults.</system:String>
+    <system:String x:Key="LogCheckingUpdates">Checking for updates...</system:String>
+    <system:String x:Key="LogMonitoringRestarted">🔄 Monitoring restarted:</system:String>
+    <system:String x:Key="FileSizeKB">KB</system:String>
+    <system:String x:Key="FileSizeMB">MB</system:String>
+    
+    <!-- Footer -->
+    <system:String x:Key="FooterText">Copyright © 2026 | @ryanekopram | @ryanekoapps | Made in Indonesia 🇮🇩</system:String>
+    
+    <!-- Folder Picker Dialog -->
+    <system:String x:Key="SelectDriveFolder">Select Drive Folder</system:String>
+    <system:String x:Key="CreateNewFolder">Create New Folder</system:String>
+    <system:String x:Key="Loading">Loading...</system:String>
+    <system:String x:Key="NoSubfolders">No subfolders</system:String>
+    <system:String x:Key="ClickSelectHint">Click 'Select This Folder' to select current folder</system:String>
+    <system:String x:Key="WillSelect">Will select: </system:String>
+    <system:String x:Key="SelectThisFolder">Select This Folder</system:String>
+    <system:String x:Key="Close">Close</system:String>
+    <system:String x:Key="NewFolderTitle">Create New Folder</system:String>
+    <system:String x:Key="FolderNamePrompt">Folder name:</system:String>
+    <system:String x:Key="DefaultFolderName">New Folder</system:String>
+    <system:String x:Key="MyDrive">My Drive</system:String>
+    
+    <!-- License Messages -->
+    <system:String x:Key="LicenseLockedTitle">License Locked</system:String>
+    <system:String x:Key="LicenseLockedMessage">Your license is active on another device. Please contact support to transfer your license.</system:String>
+    <system:String x:Key="LicenseValidating">Validating...</system:String>
+    <system:String x:Key="LicenseEnterKey">Please enter a license key.</system:String>
+    <system:String x:Key="LicenseInvalid">Invalid license key or hardware mismatch.</system:String>
+    <system:String x:Key="LicenseError">Error: </system:String>
+    <system:String x:Key="LogLicenseVerified">License verified successfully.</system:String>
+    <system:String x:Key="LogLicenseUnlicensed">Trial / Unlicensed Mode. Please enter license.</system:String>
+    <system:String x:Key="SerialEmpty">Serial code cannot be empty</system:String>
+    <system:String x:Key="LicenseActivated">Activated!</system:String>
+    <system:String x:Key="LicenseAlreadyUsed">License already used on another device. Contact Admin.</system:String>
+    <system:String x:Key="LicenseNotFound">Serial number not found</system:String>
+    <system:String x:Key="ConnectionFailed">Connection failed. Check your internet.</system:String>
+    <system:String x:Key="LicenseErrorGeneric">An error occurred. Please try again.</system:String>
+    <system:String x:Key="VerifyingLicenseTitle">Verifying License</system:String>
+    <system:String x:Key="VerifyingLicenseMessage">Verifying your license...</system:String>
+    <system:String x:Key="NoInternetTitle">No Internet</system:String>
+    <system:String x:Key="NoInternetMessage">Cannot verify license. Check your internet connection and try again.</system:String>
+    <system:String x:Key="RetryButton">Retry</system:String>
+    <system:String x:Key="QuitButton">Quit</system:String>
+    
+</ResourceDictionary>

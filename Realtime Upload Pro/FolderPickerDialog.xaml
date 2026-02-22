@@ -1,0 +1,131 @@
+<Window x:Class="Realtime_Upload_Pro.FolderPickerDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="http://schemas.modernwpf.com/2019"
+        ui:WindowHelper.UseModernWindowStyle="True"
+        Title="{DynamicResource SelectDriveFolder}" Height="500" Width="550"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResize" MinHeight="400" MinWidth="450"
+        Icon="Assets/logo.png">
+    
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+    </Window.Resources>
+    
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Breadcrumb Navigation -->
+        <Border Grid.Row="0" Background="{DynamicResource SystemControlBackgroundListLowBrush}" 
+                CornerRadius="4" Padding="8" Margin="0,0,0,12">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                
+                <!-- Breadcrumb Path -->
+                <ItemsControl x:Name="BreadcrumbItems" ItemsSource="{Binding BreadcrumbPath}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal"/>
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                <Button Content="{Binding Name}" 
+                                        Command="{Binding DataContext.NavigateToBreadcrumbCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                        CommandParameter="{Binding}"
+                                        Padding="8,4" Margin="0,0,2,0"
+                                        Background="Transparent" BorderThickness="0"
+                                        Foreground="{DynamicResource SystemControlForegroundBaseHighBrush}"
+                                        FontWeight="SemiBold"/>
+                                <TextBlock Text="›" VerticalAlignment="Center" Margin="2,0,4,0" 
+                                           Foreground="{DynamicResource SystemControlForegroundBaseMediumBrush}"
+                                           FontSize="14" FontWeight="Bold"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                
+                <!-- Create Folder Button -->
+                <Button Grid.Column="1" ToolTip="{DynamicResource CreateNewFolder}" 
+                        Command="{Binding CreateFolderCommand}" Padding="8,4">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="📁" FontFamily="Segoe UI Emoji" Margin="0,0,4,0"/>
+                        <TextBlock Text="+"/>
+                    </StackPanel>
+                </Button>
+            </Grid>
+        </Border>
+        
+        <!-- Folder List -->
+        <Border Grid.Row="1" Background="{DynamicResource SystemControlBackgroundAltHighBrush}" 
+                CornerRadius="4" BorderBrush="{DynamicResource SystemControlForegroundBaseMediumLowBrush}" BorderThickness="1">
+            <Grid>
+                <!-- Loading Indicator -->
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center"
+                            Visibility="{Binding IsLoading, Converter={StaticResource BoolToVis}}">
+                    <ui:ProgressRing IsActive="{Binding IsLoading}" Width="40" Height="40"/>
+                    <TextBlock Text="{DynamicResource Loading}" Margin="0,8,0,0" HorizontalAlignment="Center" Opacity="0.7"/>
+                </StackPanel>
+                
+                <!-- Empty State -->
+                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center"
+                            Visibility="{Binding IsEmpty, Converter={StaticResource BoolToVis}}">
+                    <TextBlock Text="📁" FontSize="48" HorizontalAlignment="Center" FontFamily="Segoe UI Emoji" Opacity="0.5"/>
+                    <TextBlock Text="{DynamicResource NoSubfolders}" Margin="0,8,0,0" HorizontalAlignment="Center" Opacity="0.7"/>
+                    <TextBlock Text="{DynamicResource ClickSelectHint}" 
+                               Margin="0,4,0,0" HorizontalAlignment="Center" Opacity="0.5" FontSize="11"/>
+                </StackPanel>
+                
+                <!-- Folder ListView -->
+                <ListView x:Name="FolderListView" ItemsSource="{Binding Folders}" 
+                          SelectedItem="{Binding SelectedFolder, Mode=TwoWay}"
+                          SelectionChanged="FolderListView_SelectionChanged"
+                          MouseDoubleClick="FolderListView_DoubleClick"
+                          Visibility="{Binding HasFolders, Converter={StaticResource BoolToVis}}"
+                          Background="Transparent" BorderThickness="0">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Margin="8,6">
+                                <TextBlock Text="📁" FontSize="20" VerticalAlignment="Center" Margin="0,0,12,0" FontFamily="Segoe UI Emoji"/>
+                                <TextBlock Text="{Binding Name}" FontSize="14" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </Grid>
+        </Border>
+        
+        <!-- Current Selection Info -->
+        <Border Grid.Row="2" Margin="0,12,0,0" Padding="8" 
+                Background="{DynamicResource SystemControlBackgroundListLowBrush}" CornerRadius="4">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="📍" FontFamily="Segoe UI Emoji" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <TextBlock Text="{DynamicResource WillSelect}" VerticalAlignment="Center" Opacity="0.7"/>
+                <TextBlock Text="{Binding SelectionDisplayName}" VerticalAlignment="Center" FontWeight="SemiBold"/>
+            </StackPanel>
+        </Border>
+        
+        <!-- Action Buttons -->
+        <Grid Grid.Row="3" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            
+            <Button Grid.Column="1" Content="{DynamicResource SelectThisFolder}" Command="{Binding SelectFolderCommand}" 
+                    Style="{StaticResource AccentButtonStyle}"
+                    Padding="16,8" Margin="0,0,8,0"/>
+            <Button Grid.Column="2" Content="{DynamicResource Close}" IsCancel="True" Click="CloseButton_Click" Padding="16,8"/>
+        </Grid>
+    </Grid>
+</Window>

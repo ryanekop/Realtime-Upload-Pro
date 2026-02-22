@@ -1,0 +1,35 @@
+{
+  "Items": [
+    {
+      "Version": "1.2",
+      "ReleaseDate": "2026-02-22T00:00:00Z",
+      "ReleaseNotes": "# What's New in v1.2\n\n## Changes\n- Migrated auto-update from NetSparkle to AutoUpdater.NET\n- Simplified update dialog (no changelog page)\n- Improved update reliability",
+      "DownloadLink": "https://github.com/ryanekop/Realtime-Upload-Pro/releases/download/v1.2/Realtime.Upload.Pro.v1.2.exe",
+      "DownloadSignature": "",
+      "IsCritical": false
+    },
+    {
+      "Version": "1.1",
+      "ReleaseDate": "2026-02-16T00:00:00Z",
+      "ReleaseNotes": "# What's New in v1.1\n\n## New Features\n- License verification dialog on app startup\n- No-internet detection with retry option\n- Sound alerts for activation success/failure\n- Language preference persistence\n- Auto-update functionality via NetSparkle\n\n## Improvements\n- Compact header design (smaller fonts & tagline)\n- Standardized window styles across all modules\n- UI width and height optimization (640px default width)\n- Footer update with @ryanekoapps branding\n- Migrated license API to new server\n\n## Bug Fixes\n- Fixed login button becoming disabled when browser is closed\n- Fixed support app launcher not finding x86 applications",
+      "DownloadLink": "https://github.com/ryanekop/Realtime-Upload-Pro/releases/download/1.1-Windows/Realtime.Upload.Pro.v1.1.exe",
+      "DownloadSignature": "",
+      "IsCritical": false
+    },
+    {
+      "Version": "1.0.1",
+      "ReleaseDate": "2026-02-01T00:00:00Z",
+      "ReleaseNotes": "# What's New in v1.0.1\n\n## Bug Fixes\n- Fixed login button becoming disabled when browser is closed\n- Fixed support app launcher not finding x86 applications\n\n## Improvements\n- Added auto-update functionality via NetSparkle\n- Improved error handling for authentication flow",
+      "DownloadLink": "https://github.com/yourusername/realtime-upload-pro/releases/download/v1.0.1/RealtimeUploadPro_1.0.1_Setup.exe",
+      "DownloadSignature": "",
+      "IsCritical": false
+    },
+    {
+      "Version": "1.0.0",
+      "ReleaseDate": "2026-01-20T00:00:00Z",
+      "ReleaseNotes": "# Initial Release\n\n- Real-time folder monitoring\n- Google Drive upload integration\n- QR Code generation\n- TinyURL shortlink support\n- Support for Sony, Canon, Nikon, Fuji, Capture One, and Lightroom",
+      "DownloadLink": "https://github.com/yourusername/realtime-upload-pro/releases/download/v1.0.0/RealtimeUploadPro_1.0.0_Setup.exe",
+      "DownloadSignature": ""
+    }
+  ]
+}

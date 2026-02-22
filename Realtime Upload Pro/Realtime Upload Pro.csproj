@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Realtime_Upload_Pro</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
+    <PlatformTarget>x86</PlatformTarget>
+    
+    <!-- Version Info -->
+    <Version>1.2.0</Version>
+    <FileVersion>1.2.0.0</FileVersion>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
+    
+    <!-- Product Info -->
+    <Product>Realtime Upload Pro</Product>
+    <Company>Your Company Name</Company>
+    <Copyright>Copyright © 2026</Copyright>
+    <Description>Real-time folder monitoring and Google Drive upload application</Description>
+    
+    <!-- Only include English and Indonesian localization -->
+    <SatelliteResourceLanguages>en;id</SatelliteResourceLanguages>
+    
+    <!-- Suppress warnings -->
+    <NoWarn>$(NoWarn);MSB3026;CS8618;CS8602;CS8604</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="Google.Apis.Drive.v3" Version="1.73.0.3996" />
+    <PackageReference Include="Google.Apis.Oauth2.v2" Version="1.68.0.1869" />
+    <PackageReference Include="ModernWpfUI" Version="0.9.6" />
+    <PackageReference Include="Autoupdater.NET.Official" Version="1.9.2" />
+    <PackageReference Include="QRCoder" Version="1.7.0" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="10.0.2" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <Content Include="Assets\logo.ico" />
+  </ItemGroup>
+
+<ItemGroup>
+  <Resource Include="Assets\**\*.png" />
+</ItemGroup>
+
+</Project>
+

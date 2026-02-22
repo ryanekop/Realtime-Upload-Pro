@@ -1,0 +1,35 @@
+<Window x:Class="Realtime_Upload_Pro.InputDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:ui="http://schemas.modernwpf.com/2019"
+        ui:WindowHelper.UseModernWindowStyle="True"
+        Title="{Binding DialogTitle}" Height="180" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <TextBlock Grid.Row="0" x:Name="PromptText" Text="" Margin="0,0,0,8"/>
+        
+        <TextBox Grid.Row="1" x:Name="InputTextBox" Padding="8" 
+                 ui:ControlHelper.PlaceholderText="Enter value..."/>
+        
+        <Grid Grid.Row="3" Margin="0,16,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+            
+            <Button Grid.Column="1" Content="OK" Click="OkButton_Click" 
+                    Style="{StaticResource AccentButtonStyle}" Padding="24,8" Margin="0,0,8,0" IsDefault="True"/>
+            <Button Grid.Column="2" Content="Cancel" Click="CancelButton_Click" Padding="24,8" IsCancel="True"/>
+        </Grid>
+    </Grid>
+</Window>
